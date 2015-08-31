@@ -1,2 +1,17 @@
-# **CS 526 F2015 Computer Graphics 2**
-## Weekly Research and Project Journal
+# **CS 526 F2015 Computer Graphics 2 : Weekly Research and Project Journal**
+***
+## I. Week 1
+***
+### 1. Articles Summary
+**1.1 i.Ge: Exploring New Game Interaction Metaphors with Interactive Projection**  
+[Article link](http://dl.acm.org/citation.cfm?id=2677199.2687910&coll=DL&dl=ACM&CFID=542004281&CFTOKEN=10404832)  
+. Although there have been many innovations in video game interactive technology, such as the introduction of Nintendo Wii or Microsoft Kinect, video games are limited to the screen and with pre-defined scenarios.  
+. This paper explores new interactive technique in video games:
+* Bring games into physical environment by mixing it with virtual one.
+* Enable users to create content for the games.  
+
+. The paper tries to inspire new concepts in multiplayer games and physical-virtual mechanics. It also tries to inspire new naturalistic HCI techniques.  
+. Related works in game design and Spatial Augmented Reality: [Build Your World and Play in It](https://vimeo.com/12154930), [Twinkle](https://www.youtube.com/watch?v=A5W43iocj_c), [MotionBeam](http://www.disneyresearch.com/project/motionbeam/)  
+. i.Ge : Interactive Video Game Engine, allows users to interact and play in their surrounding environment.  
+. Spatial Augmented Reality (SAR) : technique of merging real world with projected image. (Or Projection Mapping)  
+. The game character can interact with digital objects (inside the game), physical objects (in surrounding environment) or mixed objects.
