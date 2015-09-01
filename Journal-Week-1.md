@@ -45,4 +45,8 @@ This is an interesting system/idea to bring games into our real world. Now the p
 * More field study to evaluate the effectiveness of the toolkit  
 
 **Personal Comment:**
-The toolkit is useful in making the process of creating and editing content for interactive installation faster and with better result. One idea is that, we can use this toolkit in visitor participating interactive art installation: visitors use their mobile devices to connect to a screen-based art installation --> creating, manipulating their own content.
+The toolkit is useful in making the process of creating and editing content for interactive installation faster and with better result. One idea is that, we can use this toolkit in visitor participating interactive art installation: visitors use their mobile devices to connect to a screen-based art installation --> creating, manipulating their own content.  
+
+***
+**1.3 The VideoMob Interactive Art Installation Connecting Strangers through Inclusive Digital Crowds**  
+[Article link](http://dl.acm.org/citation.cfm?id=2799389.2768208&coll=DL&dl=ACM&CFID=542004281&CFTOKEN=10404832)
