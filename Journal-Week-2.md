@@ -3,26 +3,29 @@
 ### I. Articles Summary
 **1. Levin, Golan, and Zachary Lieberman. "In-situ speech visualization in real-time interactive installation and performance." NPAR. Vol. 4. 2004.**  
 [Article link](http://dl.acm.org/citation.cfm?id=987659)  
-![f](https://farm6.staticflickr.com/5830/20627483153_dfa1a5b26d.jpg)
-. Although there have been many innovations in video game interactive technology, such as the introduction of Nintendo Wii or Microsoft Kinect, video games are limited to the screen and with pre-defined scenarios.  
-. This paper explores new interactive technique in video games:
-* Bring games into physical environment by mixing it with virtual one.
-* Enable users to create content for the games.  
+If we can visualize our speech, how does it look like. This paper presents 3 artworks to explore the image of voice/speech. And it takes inspiration from the animation Reci Reci Reci (Word Word Word) by Czech artist Michaela Pavlatova. Speech is visualized in different shapes and their forms or colors show the emotional aspect of the speech.  
+  
 
-. The paper tries to inspire new concepts in multiplayer games and physical-virtual mechanics. It also tries to inspire new naturalistic HCI techniques.  
-. Related works in game design and Spatial Augmented Reality: [Build Your World and Play in It](https://vimeo.com/12154930), [Twinkle](https://www.youtube.com/watch?v=A5W43iocj_c), [MotionBeam](http://www.disneyresearch.com/project/motionbeam/)  
-. **i.Ge** : Interactive Video Game Engine, allows users to interact and play in their surrounding environment.  
-. **Spatial Augmented Reality (SAR)** : technique of merging real world with projected image. (Or Projection Mapping)  
-. The game character can interact with digital objects (inside the game), physical objects (in surrounding environment) or mixed objects.  
-
-. The set-up includes a Microsoft Kinect to scan the environment, a projector, and a game controller. Computer vision library OpenCV for Processing is used to detect stage elements. These elements are detected with **contour detection algorithm**. The software is ported to openFrameworks for better performance.  
-. **Limits and further works**
-* Limited use of digital content: cannot be created dynamically --> incorporate AI to be part of whole experience.
-* The system fall short of 2D experience --> consider to incorporate the 3rd dimension --> more options for interaction
-* Use of body interaction --> more engaging
-
+[![link to video](https://farm1.staticflickr.com/683/21060494860_415d84d845.jpg)](https://www.youtube.com/watch?v=gd5tJcvnGUo)  
+  
+**Artwork 1:Hidden World**  
+Voice/Speech comming out of participants are visualized as interesting cloud shape, and can be seen through VR goggles. Speeches is segmented, analyzed and visualized. Duration --> length of the shape; Volume --> Diameter; Pitch --> Movement characteristic  
+  
+![Hidden Worlds](https://farm1.staticflickr.com/640/20625920354_60814bd204.jpg)  
+![Hidden Worlds](https://farm6.staticflickr.com/5641/21256610461_60da4f54cc.jpg)    
+  
+**Artwork 2:RE:MARK**  
+Similar to Hidden World, voice/speech of participants is visualized. This time, the speech is analyzed, if a certain phonemes are recognized --> display that phoneme; if not, displayed shaped based on the timbral character of vocalization: the higher the frequency the pointier and more irregular the shape is. Use CV to make shape displayed just like they come out of participants' heads.  
+  
+![Re:Mark](https://farm6.staticflickr.com/5830/20627483153_dfa1a5b26d.jpg)  
+  
+**Performance: Messa di Voce**  
+Similar to RE:MARK, but this time incorporating body movement interaction.  
+  
+[![link to video](https://farm1.staticflickr.com/687/21248621955_f5826b1425.jpg)](https://www.youtube.com/watch?v=STRMcmj-gHc) 
+  
 **Personal Comment:**
-This is an interesting system/idea to bring games into our real world. Now the player is not only the one who plays game, but also create their own game. One idea is that: game development will evolve to a new model, when game studios create the frameworks, objects, and the user will be the one who design their own game using the physical environment around them. In this way, not every one will play the same game --> more creative, more fun. The system also has another limitation: it seems to work only with simple 2D games, but not with 3D games, and immersive game environment like FPS, sports games, .etc
+The 3 artworks are very fascinating (interest a lot of kids when in exhibition). They help to answer the question "what does speech look like", and the aesthetic aspect of speech.
 
 ***
 **2. VEII: A Toolkit for Editing Multimedia Content of Interactive Installations On-site**  
