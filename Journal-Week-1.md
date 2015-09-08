@@ -1,9 +1,7 @@
 # **CS 526 F20****15 Computer Graphics 2 : Weekly Research and Project Journal**
 ***
-## I. Week 1
-***
-### 1. Articles Summary
-**1.1 i.Ge: Exploring New Game Interaction Metaphors with Interactive Projection**  
+### I. Articles Summary
+**1. i.Ge: Exploring New Game Interaction Metaphors with Interactive Projection**  
 [Article link](http://dl.acm.org/citation.cfm?id=2677199.2687910&coll=DL&dl=ACM&CFID=542004281&CFTOKEN=10404832)  
 . Although there have been many innovations in video game interactive technology, such as the introduction of Nintendo Wii or Microsoft Kinect, video games are limited to the screen and with pre-defined scenarios.  
 . This paper explores new interactive technique in video games:
@@ -26,7 +24,7 @@
 This is an interesting system/idea to bring games into our real world. Now the player is not only the one who plays game, but also create their own game. One idea is that: game development will evolve to a new model, when game studios create the frameworks, objects, and the user will be the one who design their own game using the physical environment around them. In this way, not every one will play the same game --> more creative, more fun. The system also has another limitation: it seems to work only with simple 2D games, but not with 3D games, and immersive game environment like FPS, sports games, .etc
 
 ***
-**1.2 VEII: A Toolkit for Editing Multimedia Content of Interactive Installations On-site**  
+**2. VEII: A Toolkit for Editing Multimedia Content of Interactive Installations On-site**  
 [Article link](http://dl.acm.org/citation.cfm?id=2757710.2776806&coll=DL&dl=ACM&CFID=542004281&CFTOKEN=10404832)  
 **VEII** : Visual Editor for Interactive Installation. It is a web-based toolkit that supports content collection and composition like CMS, and it supports on-site editing with a mobile device.  
 . Interactive visual installation has become popular, but content is usually created in one place, and deployed in other places --> unexpected display issues, such as readability issue due to screen resolution, projection surface, .etc--> repeated process  
@@ -48,5 +46,5 @@ This is an interesting system/idea to bring games into our real world. Now the p
 The toolkit is useful in making the process of creating and editing content for interactive installation faster and with better result. One idea is that, we can use this toolkit in visitor participating interactive art installation: visitors use their mobile devices to connect to a screen-based art installation --> creating, manipulating their own content.  
 
 ***
-**1.3 The VideoMob Interactive Art Installation Connecting Strangers through Inclusive Digital Crowds**  
+**3. The VideoMob Interactive Art Installation Connecting Strangers through Inclusive Digital Crowds**  
 [Article link](http://dl.acm.org/citation.cfm?id=2799389.2768208&coll=DL&dl=ACM&CFID=542004281&CFTOKEN=10404832)
