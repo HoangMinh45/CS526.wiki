@@ -66,4 +66,32 @@ The user uses the Wii controller and Kinect to interact with virtual objects as 
   
 The system has been used and evaluated by both designers and people from outside of design field, and they both gave good feedback about the smart disk. But more works will need to be done to improve the usability.  
 ***
-### II. Symposium
+### II. Symposium  
+**2015 Workshop on Computational Aesthetics (Expressive 2015 - Joint Symposium on Computational Aesthetics and Sketch Based Interfaces and Modeling and Non-Photorealistic Animation and Rendering - Istanbul, Turkey — June 20 - 22, 2015)**  
+[Proceeding link](http://dl.acm.org/citation.cfm?id=2811239&picked=prox&CFID=542004281&CFTOKEN=10404832)  
+The workshop was divided in to 3 sessions: Rendering and modeling, Stylization, Working with images. In particular, I am most interested in the Stylization and Working with Images sessions, the research papers in these 2 sessions are fascinating and beautiful:   
+[Style-aware robust color transfer](http://dl.acm.org/citation.cfm?id=2811244&CFID=542004281&CFTOKEN=10404832)  
+  
+![color](https://farm6.staticflickr.com/5812/21246327586_291ac6f4d6.jpg)  
+  
+[Shake it up - image decomposition and rearrangements of its constituents](http://dl.acm.org/citation.cfm?id=2811247&CFID=542004281&CFTOKEN=10404832)  
+  
+![Shake](https://farm1.staticflickr.com/636/21272586945_015877af66.jpg)  
+  
+[Image stylization by oil paint filtering using color palettes](http://dl.acm.org/citation.cfm?id=2811248&CFID=542004281&CFTOKEN=10404832)  
+  
+![Oil](https://farm6.staticflickr.com/5823/20649874514_6d53354a34.jpg)
+  
+[Non-photorealistic rendering of portraits](http://dl.acm.org/citation.cfm?id=2811249&CFID=542004281&CFTOKEN=10404832)  
+  
+![Puppet](https://farm1.staticflickr.com/621/21084690908_3fb77bca89.jpg)  
+  
+[Painting with Flowsnakes](http://dl.acm.org/citation.cfm?id=2811251&CFID=542004281&CFTOKEN=10404832)  
+  
+![Snowflake](https://farm6.staticflickr.com/5777/21272585475_45ef137495.jpg)  
+  
+[Video granular synthesis](http://dl.acm.org/citation.cfm?id=2811252&CFID=542004281&CFTOKEN=10404832)  
+  
+![Video](https://farm1.staticflickr.com/582/21246294646_8c2e51fd14.jpg)  
+  
+These works are every interesting since either they explore new ideas, such as combine video and sound in video granular synthesis, or complex algorithms in Painting with flowsnakes, and Image stylization by oil paint filtering using color palettes, or funny idea+complex algorithm in Non-photorealistic rendering of portraits.
