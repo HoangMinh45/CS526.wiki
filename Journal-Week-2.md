@@ -64,4 +64,6 @@ The user uses the Wii controller and Kinect to interact with virtual objects as 
   
 ![3DUI](https://farm1.staticflickr.com/696/21268861051_d9187c8845.jpg)  
   
-The system has been used and evaluated by both designers and people from outside of design field, and they both gave good feedback about the smart disk. But more works will need to be done to improve the usability.
+The system has been used and evaluated by both designers and people from outside of design field, and they both gave good feedback about the smart disk. But more works will need to be done to improve the usability.  
+***
+### II. Symposium
