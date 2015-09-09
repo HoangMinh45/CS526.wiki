@@ -57,7 +57,7 @@ The research (WIP) has a wide range of application in several fields --> make be
 [Article link](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=7131757&tag=1) - 2015 IEEE Symposium on 3D User Interfaces  
 This paper presents a hardware/software platform used in design review session. The system allows user to interact with CAD and visualize different data types simultaneously. The work includes the development of an immersive interface, and a smart 3D disk (projected on to the display) to interact with virtual object.  
   
-![3DUI](https://farm1.staticflickr.com/588/21072923638_08d0325e43.jpg)  
+[![link to video](https://farm1.staticflickr.com/588/21072923638_08d0325e43.jpg)](https://www.youtube.com/watch?v=afF78uhJqsQ)  
   
 The software part of the system is coded in C++ based on popular VR libraries, such as OpenSceneGraph, Delta3D, OpenCascade and VRPN. The software includes the Dune core, components, engines, IO and visualization.
 The user uses the Wii controller and Kinect to interact with virtual objects as well as the 3D smart disk.  
