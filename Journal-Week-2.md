@@ -53,5 +53,15 @@ How can best visualize the consequence according to context: some need specific,
 The research (WIP) has a wide range of application in several fields --> make better decisions: manual creation, action predictions in rescue, civilian/military use.  
 
 ***
-**3. The VideoMob Interactive Art Installation Connecting Strangers through Inclusive Digital Crowds**  
-[Article link](http://dl.acm.org/citation.cfm?id=2799389.2768208&coll=DL&dl=ACM&CFID=542004281&CFTOKEN=10404832)
+**3. Martini, Andrea, et al. "A novel 3D user interface for the immersive design review." 3D User Interfaces (3DUI), 2015 IEEE Symposium on. IEEE, 2015.**  
+[Article link](http://ieeexplore.ieee.org/xpls/abs_all.jsp?arnumber=7131757&tag=1) - 2015 IEEE Symposium on 3D User Interfaces  
+This paper presents a hardware/software platform used in design review session. The system allows user to interact with CAD and visualize different data types simultaneously. The work includes the development of an immersive interface, and a smart 3D disk (projected on to the display) to interact with virtual object.  
+  
+![3DUI](https://farm1.staticflickr.com/588/21072923638_08d0325e43.jpg)  
+  
+The software part of the system is coded in C++ based on popular VR libraries, such as OpenSceneGraph, Delta3D, OpenCascade and VRPN. The software includes the Dune core, components, engines, IO and visualization.
+The user uses the Wii controller and Kinect to interact with virtual objects as well as the 3D smart disk.  
+  
+![3DUI](https://farm1.staticflickr.com/696/21268861051_d9187c8845.jpg)  
+  
+The system has been used and evaluated by both designers and people from outside of design field, and they both gave good feedback about the smart disk. But more works will need to be done to improve the usability.
