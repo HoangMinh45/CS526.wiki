@@ -94,4 +94,14 @@ The workshop was divided in to 3 sessions: Rendering and modeling, Stylization, 
   
 ![Video](https://farm1.staticflickr.com/582/21246294646_8c2e51fd14.jpg)  
   
-These works are every interesting since either they explore new ideas, such as combine video and sound in video granular synthesis, or complex algorithms in Painting with flowsnakes, and Image stylization by oil paint filtering using color palettes, or funny idea+complex algorithm in Non-photorealistic rendering of portraits.
+These works are every interesting since either they explore new ideas, such as combine video and sound in video granular synthesis, or complex algorithms in Painting with flowsnakes, and Image stylization by oil paint filtering using color palettes, or funny idea+complex algorithm in Non-photorealistic rendering of portraits.  
+***
+### III. Ideas  
+**1. SoundConnection**  
+![Idea1](https://farm6.staticflickr.com/5786/21278137035_396994e5fa.jpg)  
+  
+**2. SoundScape**  
+![Idea2](https://farm6.staticflickr.com/5664/21090241118_40d211a923.jpg)  
+  
+**3. SoundPainting**  
+![Idea3](https://farm6.staticflickr.com/5758/21278136975_ab5d89bfbf.jpg)  
