@@ -29,30 +29,28 @@ The 3 artworks are very fascinating (interest a lot of kids when in exhibition).
 
 ***
 **2. Leigh, Sang-won, and Pattie Maes. "AfterMath: Visualizing Consequences of Actions through Augmented Reality." Proceedings of the 33rd Annual ACM Conference Extended Abstracts on Human Factors in Computing Systems. ACM, 2015.**  
-[Article link](http://dl.acm.org/citation.cfm?id=2732695)  
-If we can visualize our speech, how does it look like. This paper presents 3 artworks to explore the image of voice/speech. And it takes inspiration from the animation Reci Reci Reci (Word Word Word) by Czech artist Michaela Pavlatova. Speech is visualized in different shapes and their forms or colors show the emotional aspect of the speech.  
+[Article link](http://dl.acm.org/citation.cfm?id=2732695) - CHI EA '15 Proceedings of the 33rd Annual ACM Conference Extended Abstracts on Human Factors in Computing Systems    
+This paper presents AfterMath, a user interface concept to predict and display consequence of users' actions. In this research, the authors built an prototype and use physics simulation and AR Technology to demonstrate the use of such system.  
+This system will help us make better decision based on what we learn about in the potential consequences.  
+Related works in AR : Sixthsense (display info on existing objects), FreeD (use AR as guidance/steps to do something). But there hasn't been any research on AR-based afforded consequence.  
   
-
-[![link to video](https://farm1.staticflickr.com/683/21060494860_415d84d845.jpg)](https://www.youtube.com/watch?v=gd5tJcvnGUo)  
+![AfterMath](https://farm1.staticflickr.com/579/21246242342_1101553db2.jpg)  
   
-**Artwork 1:Hidden World**  
-Voice/Speech comming out of participants are visualized as interesting cloud shape, and can be seen through VR goggles. Speeches is segmented, analyzed and visualized. Duration --> length of the shape; Volume --> Diameter; Pitch --> Movement characteristic  
+There are 2 types of Afforded Consequences Prediction  
+* Model-driven Prediction : based on physics simulation
+* Data-driven Prediction : observe the object overtime --> make prediction based on database/machine learning  
   
-![Hidden Worlds](https://farm1.staticflickr.com/640/20625920354_60814bd204.jpg)  
-![Hidden Worlds](https://farm6.staticflickr.com/5641/21256610461_60da4f54cc.jpg)    
+![AfterMath](https://farm1.staticflickr.com/601/21264779581_94a886eea5.jpg)  
   
-**Artwork 2:RE:MARK**  
-Similar to Hidden World, voice/speech of participants is visualized. This time, the speech is analyzed, if a certain phonemes are recognized --> display that phoneme; if not, displayed shaped based on the timbral character of vocalization: the higher the frequency the pointier and more irregular the shape is. Use CV to make shape displayed just like they come out of participants' heads.  
+**Potential Application**  
+Make better decision in irreversible actions.
+Or in situation that human cannot make precise prediction.  
   
-![Re:Mark](https://farm6.staticflickr.com/5830/20627483153_dfa1a5b26d.jpg)  
-  
-**Performance: Messa di Voce**  
-Similar to RE:MARK, but this time incorporating body movement interaction.  
-  
-[![link to video](https://farm1.staticflickr.com/687/21248621955_f5826b1425.jpg)](https://www.youtube.com/watch?v=STRMcmj-gHc) 
+**Discussion**  
+How can best visualize the consequence according to context: some need specific, and some need abstract
   
 **Personal Comment:**
-The 3 artworks are very fascinating (interest a lot of kids when in exhibition). They help to answer the question "what does speech look like", and the aesthetic aspect of speech.  
+The research (WIP) has a wide range of application in several fields --> make better decisions: manual creation, action predictions in rescue, civilian/military use.  
 
 ***
 **3. The VideoMob Interactive Art Installation Connecting Strangers through Inclusive Digital Crowds**  
