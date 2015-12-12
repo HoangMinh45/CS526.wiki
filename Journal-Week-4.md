@@ -1,4 +1,4 @@
-# **CS 526 F20****15 Computer Graphics 4 : Weekly Research and Project Journal**
+# **CS 526 F20****15 Computer Graphics 2 : Weekly Research and Project Journal**
 ***
 ### I. Articles Summary
 **1. Kamvar, Sepandar D., and Jonathan Harris. "We feel fine and searching the emotional web." Proceedings of the fourth ACM international conference on Web search and data mining. ACM, 2011.**  
