@@ -8,13 +8,10 @@ In this paper, the authors present DRACO, a sketch-based interface that allows u
 ![](https://farm1.staticflickr.com/659/23380793799_681dd4f2fe.jpg)   
 
 ***
-**2. Bailey, Dan, et al. "Distributing liquids using OpenVDB." ACM SIGGRAPH 2015 Talks. ACM, 2015.**  
-[Article link](http://dl.acm.org/citation.cfm?id=2792544)  
-![](https://farm6.staticflickr.com/5658/23721253146_4995240917.jpg)
-    
-In this paper, the researchers present a light framework to simulate liquids using C++ library OpenVDB.  
-OpenVDB is a powerful C++ library to simulate substances such as water, cloud, etc...
-More on their website: [Link](http://www.openvdb.org/)
+**2. Hashimoto, Naoki, and Koki Kosaka. "Photometric compensation for practical and complex textures." ACM SIGGRAPH 2015 Posters. ACM, 2015.**  
+[Article link](http://dl.acm.org/citation.cfm?id=2787647)  
+![](https://farm1.staticflickr.com/752/23666483871_66eef23870.jpg)      
+In this paper, the researchers present a method to achieve original image when projecting image onto any surface with texture. A camera takes the projected image, compares it with the original version. Then a compensate algorithm is run to achieve the expected outcome.
   
 ***
 **3. Haouchine, Nazim, et al. "Fracture in augmented reality." ACM SIGGRAPH 2015 Posters. ACM, 2015.**  
