@@ -49,9 +49,4 @@ Below is the original painting of David Bomberg
 And here is my interpretation
 ![](https://farm6.staticflickr.com/5668/23626497562_5483196b1c.jpg)  
 To some extent, I have succeeded in mimic the composition of David Bomberg's original painting, it still lacks the orderedness and dynamism of the original version. Further refinement would be needed. 
-***
-### III. Ideas  
-**1. RF frequency visualization of event**  
-   
-**2. RF frequency visualization : amplitude through time --> line for each interest frequency**    
    
