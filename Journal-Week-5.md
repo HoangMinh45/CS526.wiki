@@ -44,7 +44,7 @@ Interaction UI use water. System consist of Kinect, Projector, PC, and Water tab
 ***
 ### II. Inventing Abstraction
 This week, we study about the movement that started Abstractionism in the early 20th century. Each of us choose an artist and one of his/her work that we found interesting and try to recreate the work in Three.js. I chose the artist David Bomberg and his dynamic painting "On the hold".  
-![link](https://farm6.staticflickr.com/5680/21990330442_83f1c26465.jpg)
+!(https://farm6.staticflickr.com/5680/21990330442_83f1c26465.jpg)
   
 ***
 ### III. Ideas  
