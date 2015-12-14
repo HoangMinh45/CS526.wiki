@@ -5,7 +5,7 @@
 [Article link](http://dl.acm.org/citation.cfm?id=2797413)    
 An immersive sound and graphic game, where users use MIDI controller or game controller to manipulate the sound composition or landscape. User has all the freedom for the control, and the result is limitless, depend on their creativity and playfulness.
   
-[](https://farm6.staticflickr.com/5630/23440821760_0a5707045a.jpg)]  
+[](https://farm6.staticflickr.com/5630/23440821760_0a5707045a.jpg)   
 [Website link](http://www.panoramic.al/)
 
 ***
