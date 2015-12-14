@@ -1,12 +1,11 @@
 # **CS 526 F20****15 Computer Graphics 2 : Weekly Research and Project Journal**
 ***
 ### I. Articles Summary
-**1. Ramallo, Fernando, and Brendan Byrne. "Panoramical." ACM SIGGRAPH 2015 Emerging Technologies. ACM, 2015.**  
-[Article link](http://dl.acm.org/citation.cfm?id=2797413)    
-An immersive sound and graphic game, where users use MIDI controller or game controller to manipulate the sound composition or landscape. User has all the freedom for the control, and the result is limitless, depend on their creativity and playfulness.
+**1. Narita, Fumiya, et al. "Texture preserving garment transfer." ACM SIGGRAPH 2015 Posters. ACM, 2015.**  
+[Article link](http://dl.acm.org/citation.cfm?id=2792622)    
+In this paper, the authors present a method of transfer garment between virtual character without changing the garment texture. They use As-Rigid-As-Possible Shape Manipulation and Surface Flattering in this research.
   
-![](https://farm6.staticflickr.com/5630/23440821760_0a5707045a.jpg)   
-[Website link](http://www.panoramic.al/)
+![](https://farm1.staticflickr.com/583/23118971174_acef91de90.jpg)   
 
 ***
 **2. Jacobson, Alec, et al. "Tangible and modular input device for character articulation." Proceedings of the adjunct publication of the 27th annual ACM symposium on User interface software and technology. ACM, 2014.**  
