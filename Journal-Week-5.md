@@ -9,17 +9,11 @@ An immersive sound and graphic game, where users use MIDI controller or game con
 [Website link](http://www.panoramic.al/)
 
 ***
-**2. Rodrigues, Ana, et al. "Sound Visualization Through a Swarm of Fireflies." Progress in Artificial Intelligence. Springer International Publishing, 2015. 664-670.**  
-[Article link](http://link.springer.com/chapter/10.1007/978-3-319-23485-4_67)  
-[![link to video](https://farm1.staticflickr.com/677/22002582825_c08be46b30.jpg)](https://www.dropbox.com/s/mjc7c2zzpj1c2oa/firefliesecosystem.mp4?dl=0)  
+**2. Jacobson, Alec, et al. "Tangible and modular input device for character articulation." Proceedings of the adjunct publication of the 27th annual ACM symposium on User interface software and technology. ACM, 2014.**  
+[Article link](http://dl.acm.org/citation.cfm?id=2659106)  
+![](https://farm6.staticflickr.com/5772/23369020599_99676a0154.jpg)
   
-Develop a multi-agent model for sound visualization : Computer art + nature-inspired multi-agent system.  
-Sound represented by source of light, attract fireflies. And when fireflies get close to light sources, they get more energy, become brighter and live longer.  
-Use Reynolds' boids algorithm for fireflies visualization. Use Minim lib in Processing for sound analysis.  
-Sound analysis : frequency(vertical position), amplitude(size), and duration.  
-Fireflies(agent) : boids algorithm, interact with light source and neighbor. Vision angle 30degree, depth of view is 150 pixel --> move in group, and keep a safe distance from each other.  
-  
-Different songs --> different pattern of fireflies swarm.  
+In this paper, the researchers use magnets and Hall-effect sensors to make an input device that can control virtual character in animation. It helps to accelerate the process of animation, in which the animator has to modify intricate movement of virtual characters.
   
 ***
 **3. Koike, Hideki, Yasushi Matoba, and Yoichi Takahashi. "AquaTop display: interactive water surface for viewing and manipulating information in a bathroom." Proceedings of the 2013 ACM international conference on Interactive tabletops and surfaces. ACM, 2013.**  
