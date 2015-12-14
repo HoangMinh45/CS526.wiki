@@ -16,12 +16,12 @@ An immersive sound and graphic game, where users use MIDI controller or game con
 In this paper, the researchers use magnets and Hall-effect sensors to make an input device that can control virtual character in animation. It helps to accelerate the process of animation, in which the animator has to modify intricate movement of virtual characters.
   
 ***
-**3. Koike, Hideki, Yasushi Matoba, and Yoichi Takahashi. "AquaTop display: interactive water surface for viewing and manipulating information in a bathroom." Proceedings of the 2013 ACM international conference on Interactive tabletops and surfaces. ACM, 2013.**  
-[Article link](http://dl.acm.org/citation.cfm?id=2512815)  
+**3. Wang, Yu, and Marc Olano. "Rigid fluid." ACM SIGGRAPH 2015 Posters. ACM, 2015.**  
+[Article link](http://dl.acm.org/citation.cfm?id=2787654)  
   
-[![link to video](https://farm6.staticflickr.com/5680/21990330442_83f1c26465.jpg)](https://www.youtube.com/watch?v=6vm12cwIp7M)  
+![](https://farm1.staticflickr.com/580/23369350729_55137cd4aa.jpg)  
   
-Interaction UI use water. System consist of Kinect, Projector, PC, and Water table top. Detect user hands gesture --> interesting interaction scenarios, use in game, entertainment, especially in Japan, where people spend a long time enjoy bathtub.
+In this paper, the researchers extend the SPH (Smooth Particle Hydrodynamic) to visualize the change between solid phase and fluid phase of substance.
 ***
 ### II. Inventing Abstraction
 This week, we study about the movement that started Abstractionism in the early 20th century. Each of us choose an artist and one of his/her work that we found interesting and try to recreate the work in Three.js. I chose the artist David Bomberg and his dynamic painting "On the hold". 
