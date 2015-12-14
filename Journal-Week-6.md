@@ -17,19 +17,11 @@ OpenVDB is a powerful C++ library to simulate substances such as water, cloud, e
 More on their website: [Link](http://www.openvdb.org/)
   
 ***
-**3. Wang, Yu, and Marc Olano. "Rigid fluid." ACM SIGGRAPH 2015 Posters. ACM, 2015.**  
-[Article link](http://dl.acm.org/citation.cfm?id=2787654)  
+**3. Haouchine, Nazim, et al. "Fracture in augmented reality." ACM SIGGRAPH 2015 Posters. ACM, 2015.**  
+[Article link](http://dl.acm.org/citation.cfm?id=2792636)  
   
-![](https://farm1.staticflickr.com/580/23369350729_55137cd4aa.jpg)  
-  
-In this paper, the researchers extend the SPH (Smooth Particle Hydrodynamic) to visualize the change between solid phase and fluid phase of substance.
-***
-### II. Inventing Abstraction
-This week, we study about the movement that started Abstractionism in the early 20th century. Each of us choose an artist and one of his/her work that we found interesting and try to recreate the work in Three.js. I chose the artist David Bomberg and his dynamic painting "On the hold". 
-Below is the original painting of David Bomberg 
-![](https://farm1.staticflickr.com/740/23734970915_136420cdd6.jpg)  
-And here is my interpretation
-![](https://farm6.staticflickr.com/5668/23626497562_5483196b1c.jpg)  
-[Click here for sourcecode](https://github.com/HoangMinh45/CS526/blob/master/onthehold.html)  
-To some extent, I have succeeded in mimic the composition of David Bomberg's original painting, it still lacks the orderedness and dynamism of the original version. Further refinement would be needed. 
+![](https://farm1.staticflickr.com/754/23721462276_61017d16ee.jpg)  
+    
+In this paper, the researchers present a method to use Computer Vision in Virtual Reality interaction that involves the change in shape of interacting object.
+
    
