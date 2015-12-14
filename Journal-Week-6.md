@@ -8,11 +8,13 @@ In this paper, the authors present a method of transfer garment between virtual 
 ![](https://farm1.staticflickr.com/583/23118971174_acef91de90.jpg)   
 
 ***
-**2. Jacobson, Alec, et al. "Tangible and modular input device for character articulation." Proceedings of the adjunct publication of the 27th annual ACM symposium on User interface software and technology. ACM, 2014.**  
-[Article link](http://dl.acm.org/citation.cfm?id=2659106)  
-![](https://farm6.staticflickr.com/5772/23369020599_99676a0154.jpg)
-  
-In this paper, the researchers use magnets and Hall-effect sensors to make an input device that can control virtual character in animation. It helps to accelerate the process of animation, in which the animator has to modify intricate movement of virtual characters.
+**2. Bailey, Dan, et al. "Distributing liquids using OpenVDB." ACM SIGGRAPH 2015 Talks. ACM, 2015.**  
+[Article link](http://dl.acm.org/citation.cfm?id=2792544)  
+![](https://farm6.staticflickr.com/5658/23721253146_4995240917.jpg)
+    
+In this paper, the researchers present a light framework to simulate liquids using C++ library OpenVDB.  
+OpenVDB is a powerful C++ library to simulate substances such as water, cloud, etc...
+More on their website: [Link](http://www.openvdb.org/)
   
 ***
 **3. Wang, Yu, and Marc Olano. "Rigid fluid." ACM SIGGRAPH 2015 Posters. ACM, 2015.**  
