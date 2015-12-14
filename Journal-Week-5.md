@@ -1,25 +1,12 @@
 # **CS 526 F20****15 Computer Graphics 2 : Weekly Research and Project Journal**
 ***
 ### I. Articles Summary
-**1. Kamvar, Sepandar D., and Jonathan Harris. "We feel fine and searching the emotional web." Proceedings of the fourth ACM international conference on Web search and data mining. ACM, 2011.**  
-[Article link](http://dl.acm.org/citation.cfm?id=1935854)    
-An emotional search engine, and a web-based artwork. Search blogs, social networks for phrase "I feel...", or "I am feeling..." --> Index the data --> User explore data --> Aware of sympathy, same feeling, .etc  
+**1. Ramallo, Fernando, and Brendan Byrne. "Panoramical." ACM SIGGRAPH 2015 Emerging Technologies. ACM, 2015.**  
+[Article link](http://dl.acm.org/citation.cfm?id=2797413)    
+An immersive sound and graphic game, where users use MIDI controller or game controller to manipulate the sound composition or landscape. User has all the freedom for the control, and the result is limitless, depend on their creativity and playfulness.
   
-
-[![link to video](https://farm1.staticflickr.com/580/21379725634_538fc40078.jpg)](http://wefeelfine.org/)  
-
-Principles for design consideration:  
-* Sentence-level analysis
-* Indexing context
-* Sentiment as the primary organizing
-* De-emphasizing ranking
-* Emphasizing browsing and summarization
-* Enabling the user to easily shift between macro and micro
-* Visualization that reflect the data
-* Direct access to the data  
-Architect: 5 modules: Crawler(search the web), Indexer(index the data), DataStore(data storage), Web Server(communication between modules), Client Application  
-  
-User study: Ask 10 males, 10 females age from 18 - 65 to explore the website without instruction --> Comment, and Interview. Result : no comment on UI, but mostly about the emotion aspect, how they feel same as the bloggers, ...  
+[](https://farm6.staticflickr.com/5630/23440821760_0a5707045a.jpg)]  
+[Website link](http://www.panoramic.al/)
 
 ***
 **2. Rodrigues, Ana, et al. "Sound Visualization Through a Swarm of Fireflies." Progress in Artificial Intelligence. Springer International Publishing, 2015. 664-670.**  
