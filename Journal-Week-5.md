@@ -42,12 +42,9 @@ Different songs --> different pattern of fireflies swarm.
   
 Interaction UI use water. System consist of Kinect, Projector, PC, and Water table top. Detect user hands gesture --> interesting interaction scenarios, use in game, entertainment, especially in Japan, where people spend a long time enjoy bathtub.
 ***
-### II. Symposium  
-**Proceedings of the Eurographics 2013 Workshop on Material Appearance Modeling: Issues and Acquisition**  
-[Proceeding link](http://dl.acm.org/citation.cfm?id=2600281)  
-Purpose : Discuss and define issue of acquisition and modeling of material appearance. 
+### II. Inventing Abstraction
+This week, we study about the movement that started Abstractionism in the early 20th century. Each of us choose an artist and one of his/her work that we found interesting and try to recreate the work in Three.js. I chose the artist David Bomberg and his dynamic painting "On the hold".  
   
-Use in automobile. How to model a real-world material:color, light reflect, .etc. Bidirectional Texture Function  
 ***
 ### III. Ideas  
 **1. RF frequency visualization of event**  
