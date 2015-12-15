@@ -11,7 +11,9 @@ In this paper, the authors present a method to reconstruct sound from video foot
 **2. Google Area Learning. Project Tango**  
 [Article link](https://developers.google.com/project-tango/overview/area-learning)  
       
-A Google project used for mapping the environment. In this project, Google creates a device that can remember the feature of the environment. Of course, the location of the device is stored in itself, and when it moves back to the previous position, it remembers that it was there before. Useful for gaming, and indoor navigation, virtual reality in museum.
+A Google project used for mapping the environment. In this project, Google creates a device that can remember the feature of the environment. Of course, the location of the device is stored in itself, and when it moves back to the previous position, it remembers that it was there before. Useful for gaming, and indoor navigation, virtual reality in museum.  
+Use computer vision to make the device be able to understand their environment.  
+SLAM : Simultaneous Localization And Mapping.
   
 
    
