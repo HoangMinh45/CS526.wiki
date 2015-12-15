@@ -22,6 +22,6 @@ More on their website: [Link](http://www.openvdb.org/)
   
 ![](https://farm1.staticflickr.com/754/23721462276_61017d16ee.jpg)  
     
-In this paper, the researchers present a method to use Computer Vision in Virtual Reality interaction that involves the change in shape of interacting object.
+In this paper, the researchers present a method to use Computer Vision in Virtual Reality interaction that involves the change in shape of interacting object. The fracture point is detected by using the subtraction technique, assuming the background is uniform. This is a drawback, since in AR or VR, the background is dynamic, which will become a hinder for this technique.
 
    
