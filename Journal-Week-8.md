@@ -7,6 +7,7 @@ In this paper, the authors present a method to reconstruct sound from video foot
   
 ![](https://farm6.staticflickr.com/5818/23731578466_129b62e6f6.jpg)   
 
+The authors evaluate the outcome result based on the intelligibilty, SNR (signal to noise ratio), and compare with the original version. They also explored the possibility of using a normal camera to achieve the same result. The sound recovery composes of 3 steps: 1. Compute Local Motion Signal, 2. Comput Global Motion Signal and 3. Denoising
 ***
 **2. Google Area Learning. Project Tango**  
 [Article link](https://developers.google.com/project-tango/overview/area-learning)  
