@@ -20,6 +20,7 @@ In this paper, the researchers present a method to achieve original image when p
   
 ![](https://farm1.staticflickr.com/633/23381105239_bef3501afb.jpg)  
    
-In this paper, the researchers present a method to reconstruct human face from a single image that isn't the frontal image of the subject. 3DMM (3D Morphable Model)
+In this paper, the researchers present a method to reconstruct human face from a single image that isn't the frontal image of the subject. 3DMM (3D Morphable Model)  
+The authors modified equations in previous researches, such as introducing the Silhouette term, Inner point term, and Facial likelihood term.
 
    
