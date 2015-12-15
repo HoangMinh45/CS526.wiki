@@ -5,7 +5,8 @@
 [Article link](http://dl.acm.org/citation.cfm?id=2614221)    
 In this paper, the authors present DRACO, a sketch-based interface that allows users to add animation into static drawings.
   
-![](https://farm1.staticflickr.com/659/23380793799_681dd4f2fe.jpg)   
+![](https://farm1.staticflickr.com/659/23380793799_681dd4f2fe.jpg)  
+The interface is based on a framework called Kinetic Texture. The interface helps animators to accelerate their animation process, since they can only draw one and then choose an appropriate action for objects to animate. 
 
 ***
 **2. Hashimoto, Naoki, and Koki Kosaka. "Photometric compensation for practical and complex textures." ACM SIGGRAPH 2015 Posters. ACM, 2015.**  
